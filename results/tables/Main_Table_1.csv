@@ -1,0 +1,12 @@
+Target class,Dominant reporting signatures,Main organ-system axes,Network bridge evidence,ML-aligned organ axes,Overall interpretive tier
+MAPK/KRAS,Rhabdomyolysis/myopathy [MSK]; Ocular toxicity [Ocular]; Visual toxicity [Ocular],Ocular; Hepatic; Dermatologic,"4 primary; 0 PPI-rescued; anchors: MAPK1, MAPK3",Dermatologic (supported); Hepatobiliary (exploratory),Convergent
+VEGFR/multikinase,Hand-foot [Dermatologic]; Dysphonia Voice [Other]; Hypertension [Vascular],Vascular; GI; Hepatic,"4 primary; 0 PPI-rescued; anchors: FLT1, KDR, PDGFRB",Gastrointestinal (exploratory); Hepatobiliary (exploratory); Vascular (exploratory),Convergent
+FGFR/PI3K/AKT/mTOR,Hyperglycaemia [Endocrine]; Fluid/electrolyte laboratory abnormalities [Metabolic]; Dehydration [Fluid],Endocrine,"2 primary; 1 PPI-rescued; anchors: AKT2, MTOR, PIK3CA, PTEN",Endocrine (supported),Convergent
+ALK/ROS1/MET/RET/NTRK,Edema/effusion [Fluid]; Hepatic laboratory injury [Hepatic]; Rhabdomyolysis/myopathy [MSK],Hepatic; Fluid,2 primary; 0 PPI-rescued; anchors: KDR,Fluid Balance (exploratory); Hepatobiliary (exploratory),Convergent
+ABL TKI,Pancreatic Toxicity [Hepatic]; Peripheral ischemia/claudication [Vascular]; Pulmonary Hypertension [Pulmonary],Fluid; Cardiac; Multisystem,0 primary; 3 PPI-rescued; anchors: PDGFRB,Fluid Balance (exploratory),Convergent
+CDK4/6,Immunosuppression [Immune]; Lacrimation [Ocular]; RBC Morphology Abnormality [Hematologic],GI; MSK; Other,"0 primary; 1 PPI-rescued; anchors: CDK6, E2F1, RB1",Gastrointestinal (exploratory),Convergent
+BTK/JAK/BCL2,Leukocytosis [Hematologic]; Bleeding Hematoma [Hematologic]; Immune dysregulation/immunodeficiency [Immune],Hematologic; Infectious; Cardiac,"3 primary; 0 PPI-rescued; anchors: BCL2, JAK2, MCL1",—,Signal + network
+PARP,Anemia [Hematologic]; Bone marrow failure/pancytopenia [Hematologic]; GI perforation/obstruction [GI],—,0 primary; 2 PPI-rescued; anchors: TP53,—,Signal + network
+EGFR/HER TKI,Nail Toxicity [Dermatologic]; Acneiform Eruption [Dermatologic]; Diarrhea/colitis [GI],Dermatologic,—,Dermatologic (supported),Signal + ML-axis
+Endocrine targeted SM,Gonadal/hormonal disorders [Endocrine]; Sexual dysfunction [Endocrine]; Injection-site reactions [Dermatologic],Endocrine; MSK; Constitutional,—,Endocrine (supported),Signal + ML-axis
+FLT3/IDH/Hh/EZH2/XPO1,Inflammatory Residual Syndrome [Immune]; Dysgeusia Taste [Neurologic]; Sepsis [Infectious],Hematologic,—,—,Signal only

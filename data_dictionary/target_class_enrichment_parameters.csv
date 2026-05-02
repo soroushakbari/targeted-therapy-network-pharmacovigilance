@@ -1,0 +1,17 @@
+parameter,value
+class_level_comparator,Target class versus all other target classes within the 110-drug study universe
+class_level_primary_effect,Class-level reporting odds ratio (class ROR)
+class_level_secondary_effect,Class-level PRR
+class_level_fdr_scope,Benjamini-Hochberg FDR within each analysis level
+min_class_A_exploratory,10
+min_class_A_high_confidence,20
+class_ror025_threshold,1
+class_fdr_alpha,0.05
+min_multi_drug_high_confidence_support,2
+dominance_share_flag,0.8
+pt_strict_dominance_share,0.75
+primary_signature_layer,family
+organ_layer_interpretation,"toxicity burden axis only, not specific mechanistic claim"
+pt_layer_interpretation,supplementary/detail layer
+unclassified_class_handling,retained and flagged; not used as main biological target-class claim
+claim_guardrail,"reporting enrichment/signature only; not incidence, prevalence, clinical risk, causality, or comparative safety"

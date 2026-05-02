@@ -1,0 +1,6 @@
+check_id,status,observed,expected,severity
+network_module_files_present,PASS,none,none,FATAL
+wrapper_present,PASS,TRUE,TRUE,FATAL
+old_misleading_seed_only_replaced,PASS,network workflow represented by ordered module scripts,seed mapping plus PPI proximity scripts present,FATAL
+no_internal_project_management_terms,PASS,none,none,FATAL
+11a2_network_patch_gate,PASS,fatal failures: 0,fatal failures: 0,FATAL

@@ -1,0 +1,10 @@
+check_id,status,observed,expected,severity
+repo_root_created,PASS,TRUE,TRUE,FATAL
+readme_created,PASS,TRUE,TRUE,FATAL
+license_created,PASS,TRUE,TRUE preferred,WARNING
+gitignore_created,PASS,TRUE,TRUE preferred,WARNING
+citation_created,PASS,TRUE,TRUE preferred,WARNING
+required_files_present,FAIL,Network-medicine prioritization; Figure S1 PDF,none,FATAL
+no_internal_repair_scripts_included,PASS,none,none,FATAL
+no_branch_lock_qc_plots_included,PASS,none,none,FATAL
+repository_release_gate,FAIL,fatal failures: 1,fatal failures: 0,FATAL

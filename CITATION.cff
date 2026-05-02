@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript once available."
+title: "Phenotype-governed network pharmacovigilance of targeted anticancer therapy reporting signatures"
+authors:
+  - family-names: "Akbari Ardabili"
+    given-names: "Soroush"
+year: 2026
+license: MIT
+repository-code: "https://github.com/<username>/targeted-therapy-network-pharmacovigilance"

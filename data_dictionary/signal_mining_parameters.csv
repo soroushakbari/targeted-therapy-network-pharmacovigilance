@@ -1,0 +1,21 @@
+parameter,value
+analysis_unit,report-drug-event level
+comparator,same event in all other study drugs
+zero_event_pairs_included,TRUE
+drug_denominator_source,raw_checkpoint_unique_report_uid_per_drug
+effect_measure_primary,Reporting odds ratio (ROR)
+effect_measure_secondary,Proportional reporting ratio (PRR)
+confidence_interval,Wald 95% CI for log ROR
+zero_cell_correction,Haldane-Anscombe 0.5 correction when any 2x2 cell is zero
+p_value_method,two-sided Wald z-test from log ROR
+multiple_testing,Benjamini-Hochberg FDR within each analysis level
+pt_min_a_exploratory,3
+pt_min_a_high_confidence,5
+family_min_a_exploratory,5
+family_min_a_high_confidence,10
+organ_min_a_exploratory,5
+organ_min_a_high_confidence,10
+ror_lcl_threshold,1
+fdr_alpha,0.05
+family_event_key,phenotype_family_signal_key
+claim_guardrail,"Signals represent relative reporting enrichment, not incidence, prevalence, risk, causality, or comparative clinical safety."
